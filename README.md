@@ -1,4 +1,3 @@
-# rowflow-privacy
 # Privacy Policy for RowFlow
 
 **Last Updated:** December 2026
